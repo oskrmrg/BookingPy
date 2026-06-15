@@ -1,0 +1,37 @@
+body {
+    background-color: #121212;
+    color: white;
+}
+
+.card {
+    background-color: #1e1e1e;
+    color: white;
+    border: none;
+    border-radius: 15px;
+}
+
+.form-control {
+    background-color: #2b2b2b;
+    color: white;
+    border: 1px solid #444;
+}
+
+.form-control:focus {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+.hero {
+
+    background-image: url("../img/fondo1.png");
+    background-size: cover;
+    background-position: center;
+
+    min-height: 90vh;
+    max-height: 400px;
+    object-fit: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

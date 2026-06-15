@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}BookingPy{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <main class="flex-grow-1">
+        <nav class="navbar navbar-dark bg-dark">
+            <div class="container">
+                <span class="navbar-brand">
+                    <h4>My Dashboard</h4>
+                    <p>{{ session["user_name"] }} - Customer</p>
+                </span>
+
+                <a href="{{ url_for('logout') }}" class="btn btn-danger">Logout</a>
+            </div>
+
+        </nav>
+        <div class="container mt-5">
+            <form method="POST">
+
+                <label class="form-label">Service</label>
+                <select name="service" class="form-select">
+                    <option>Haircut</option>
+                    <option>Beard Trim</option>
+                    <option>Massage</option>
+                </select>
+
+                <label class="form-label">Date</label>
+                <input type="date" name="date" class="form-control">
+
+                <label class="form-label">Time</label>
+                <input type="time" name="time" class="form-control">
+
+                <div class="d-flex gap-2 mt-3">
+                    <button type="submit" class="btn btn-success">Create Booking</button>
+                    <button type="button" class="btn btn-secondary"
+                        onclick="window.location.href='/dashboard'">Back</button>
+
+                </div>
+
+            </form>
+
+        </div>
+    </main>
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        BookingPy
+        Final Project - Code in Place 2026 -
+        Developed by Oscar Rodriguez
+    </footer>
+</body>
+
+</html>
